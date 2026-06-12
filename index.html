@@ -1,0 +1,1068 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Optimization Meta Tags -->
+  <title>Nexora | Elite Human-AI Consulting & Professional Transformation</title>
+  <meta name="description"
+    content="Nexora blends elite human expertise with advanced artificial intelligence to deliver LinkedIn optimization, AI productivity, career growth, and compliance consulting.">
+  <meta name="keywords"
+    content="Nexora, Executive Consulting, AI Productivity, Career Growth, LinkedIn Optimization, Compliance advisory, Leadership Development">
+  <meta name="author" content="Nexora Group">
+  <link rel="canonical" href="https://nexora.co">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nexora | Elite Human-AI Consulting & Professional Transformation">
+  <meta property="og:description"
+    content="Empowering smarter careers and robust enterprise practices with intelligent, hybrid human-AI advisory.">
+  <meta property="og:image" content="https://nexora.co/assets/og-image.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Nexora | Elite Human-AI Consulting & Professional Transformation">
+  <meta property="twitter:description" content="Empowering smarter careers with hybrid human-AI solutions.">
+
+  <!-- Tailwind CSS v4.0 CDN compiler -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- Custom CSS Link -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="relative min-h-screen text-slate-300 antialiased overflow-x-hidden bg-[#020205]">
+
+  <!-- Interactive Canvas Background -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Glowing Background Orbs -->
+  <div class="glow-blob blob-1"></div>
+  <div class="glow-blob blob-2"></div>
+  <div class="glow-blob blob-3"></div>
+
+  <!-- Grid Overlay Line Pattern -->
+  <div class="grid-bg-overlay"></div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header id="navbar"
+    class="fixed top-0 left-0 w-full py-5 z-40 transition-all duration-300 bg-[#020205]/40 backdrop-blur-sm border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex items-center justify-between">
+
+      <!-- Left Side Links -->
+      <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-400">
+        <a href="#services" class="hover:text-cyan-400 transition-colors duration-200"
+          data-i18n="nav_services">Services</a>
+        <a href="#philosophy" class="hover:text-cyan-400 transition-colors duration-200"
+          data-i18n="nav_philosophy">Philosophy</a>
+        <a href="#contact" class="hover:text-cyan-400 transition-colors duration-200"
+          data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- Centered Logo -->
+      <div class="flex-1 md:flex-none text-center md:absolute md:left-1/2 md:-translate-x-1/2">
+        <a href="#"
+          class="inline-block text-2xl font-extrabold tracking-[0.3em] text-white hover:opacity-95 transition-opacity">
+          NEX<span class="text-cyan-400">O</span>RA
+        </a>
+      </div>
+
+      <!-- Right Side CTA Button & Language Dropdown -->
+      <div class="hidden md:flex items-center gap-4">
+        <!-- Language Selector -->
+        <div class="lang-selector">
+          <button
+            class="lang-trigger-btn flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-slate-400 hover:text-white border border-white/10 rounded bg-slate-900/40 hover:bg-slate-900/60 transition-all focus:outline-none">
+            <span class="active-lang-label">EN</span>
+            <svg class="w-3 h-3 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="lang-dropdown">
+            <button class="lang-option active" data-lang-code="en">English</button>
+            <button class="lang-option" data-lang-code="si">සිංහල</button>
+            <button class="lang-option" data-lang-code="ta">தமிழ்</button>
+          </div>
+        </div>
+
+        <button
+          class="btn-open-booking px-5 py-2 text-xs font-semibold uppercase tracking-wider text-cyan-400 border border-cyan-400/30 rounded bg-cyan-950/10 hover:bg-cyan-400 hover:text-black hover:border-cyan-400 shadow-[0_0_15px_rgba(6,182,212,0.1)] transition-all duration-300"
+          data-i18n="nav_cta">
+          Book Consultation
+        </button>
+      </div>
+
+      <!-- Mobile Hamburger Button -->
+      <div class="md:hidden flex items-center">
+        <button id="mobile-menu-btn" class="text-slate-400 hover:text-white focus:outline-none"
+          aria-label="Toggle navigation menu">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu"
+      class="hidden md:hidden absolute top-full left-0 w-full bg-[#030712]/95 border-b border-white/5 backdrop-blur-xl px-6 py-8 space-y-6 shadow-2xl transition-all duration-300 opacity-0 -translate-y-4">
+      <nav class="flex flex-col space-y-4 text-base font-medium">
+        <a href="#services" class="text-slate-300 hover:text-cyan-400 transition-colors py-2 border-b border-white/5"
+          data-i18n="nav_services">Services</a>
+        <a href="#philosophy" class="text-slate-300 hover:text-cyan-400 transition-colors py-2 border-b border-white/5"
+          data-i18n="nav_philosophy">Philosophy</a>
+        <a href="#contact" class="text-slate-300 hover:text-cyan-400 transition-colors py-2"
+          data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- Mobile Language Selector Row -->
+      <div class="flex items-center justify-between border-t border-b border-white/5 py-4 my-2">
+        <span class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Select Language</span>
+        <div class="lang-selector">
+          <button
+            class="lang-trigger-btn flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-slate-400 hover:text-white border border-white/10 rounded bg-slate-900/60 focus:outline-none">
+            <span class="active-lang-label">EN</span>
+            <svg class="w-3 h-3 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7" />
+            </svg>
+          </button>
+          <div class="lang-dropdown">
+            <button class="lang-option active" data-lang-code="en">English</button>
+            <button class="lang-option" data-lang-code="si">සිංහල</button>
+            <button class="lang-option" data-lang-code="ta">தமிழ்</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-2">
+        <button
+          class="btn-open-booking w-full py-3 text-center text-sm font-semibold uppercase tracking-wider text-black bg-cyan-400 rounded hover:bg-cyan-300 transition-colors"
+          data-i18n="nav_cta">
+          Book Consultation
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="relative min-h-screen flex items-center justify-center pt-28 pb-16 z-20 hero-bg-image">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 text-center">
+
+      <!-- Micro tag -->
+      <div
+        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-cyan-500/20 bg-cyan-500/5 text-xs font-semibold text-cyan-400 uppercase tracking-widest mb-8 animate-pulse"
+        data-i18n="hero_tag">
+        <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+        Next-Generation Consulting Paradigm
+      </div>
+
+      <!-- Headline -->
+      <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-white mb-6 leading-[1.15]">
+        <span data-i18n="hero_title_1">Where Experience Meets</span><br>
+        <span class="text-gradient-cyan" data-i18n="hero_title_2">Opportunity</span>
+      </h1>
+
+      <!-- Subtitle -->
+      <p class="max-w-2xl mx-auto text-lg md:text-xl text-slate-400 mb-10 leading-relaxed font-light"
+        data-i18n="hero_subtitle">
+        Empowering Smarter Careers and Corporate Agility with Intelligent Solutions. Bridging executive wisdom and
+        disruptive AI systems.
+      </p>
+
+      <!-- CTA Buttons Group -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+        <button
+          class="btn-open-booking w-full sm:w-auto px-8 py-4 text-sm font-semibold rounded bg-cyan-400 text-black hover:bg-cyan-300 shadow-[0_0_25px_rgba(6,182,212,0.3)] transition-all duration-300 transform hover:-translate-y-0.5"
+          data-i18n="hero_cta_primary">
+          Book a Consultation
+        </button>
+        <a href="#services"
+          class="w-full sm:w-auto px-8 py-4 text-sm font-semibold rounded border border-white/10 hover:border-white/20 bg-white/5 hover:bg-white/10 text-white transition-all duration-300 text-center"
+          data-i18n="hero_cta_secondary">
+          Explore Services
+        </a>
+      </div>
+
+      <!-- High-Tech Trust Badges / Social Proof -->
+      <div class="border-t border-white/5 pt-12 max-w-5xl mx-auto">
+        <p class="text-xs font-semibold tracking-wider text-slate-500 uppercase mb-6" data-i18n="trust_title">Proven
+          Metrics Across Elite Organizations</p>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+          <div class="glass-panel py-5 px-4 rounded border border-white/5">
+            <div class="text-3xl font-extrabold text-white">500+</div>
+            <div class="text-xs text-slate-500 mt-1 uppercase font-medium tracking-wider" data-i18n="metric_placed">
+              Executives Placed</div>
+          </div>
+          <div class="glass-panel py-5 px-4 rounded border border-white/5">
+            <div class="text-3xl font-extrabold text-white">10x</div>
+            <div class="text-xs text-slate-500 mt-1 uppercase font-medium tracking-wider" data-i18n="metric_roi">Average
+              Advisory ROI</div>
+          </div>
+          <div class="glass-panel py-5 px-4 rounded border border-white/5">
+            <div class="text-3xl font-extrabold text-white">98%</div>
+            <div class="text-xs text-slate-500 mt-1 uppercase font-medium tracking-wider"
+              data-i18n="metric_productivity">AI Productivity Boost</div>
+          </div>
+          <div class="glass-panel py-5 px-4 rounded border border-white/5">
+            <div class="text-3xl font-extrabold text-white">15+</div>
+            <div class="text-xs text-slate-500 mt-1 uppercase font-medium tracking-wider" data-i18n="metric_experience">
+              Years Industry Advisory</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SERVICES SECTION
+       ========================================== -->
+  <section id="services" class="py-24 relative z-20 border-t border-white/5 bg-[#030712]/30">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="text-xs font-semibold uppercase tracking-widest text-cyan-400 mb-3" data-i18n="services_tag">Service
+          Matrix</h2>
+        <p class="text-3xl md:text-4xl font-extrabold text-white mb-4" data-i18n="services_title">Precision Services for
+          Modern Leaders</p>
+        <p class="text-slate-400 text-base md:text-lg font-light leading-relaxed" data-i18n="services_subtitle">
+          Unlock highly specialized frameworks mapped to professional branding, digital scaling, and corporate
+          oversight.
+        </p>
+      </div>
+
+      <!-- 3x2 Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Service 1: LinkedIn Optimization -->
+        <div
+          class="glass-panel glass-panel-hover p-8 rounded-lg flex flex-col justify-between group transition-all duration-300">
+          <div>
+            <div
+              class="w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center text-cyan-400 border border-blue-500/20 mb-6 group-hover:scale-110 transition-transform duration-300">
+              <!-- LinkedIn/Network SVG -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-3" data-i18n="service1_title">LinkedIn Optimization</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6 font-light" data-i18n="service1_desc">
+              Transform your social presence into a strategic magnet. We construct search-optimized copy and brand
+              narratives that attract global venture partners, talent, and board appointments.
+            </p>
+          </div>
+          <button
+            class="btn-open-booking text-xs font-semibold text-cyan-400 hover:text-white flex items-center group-hover:translate-x-1 transition-all"
+            data-service="LinkedIn Optimization" data-i18n="service1_cta">
+            Schedule Brand Audit
+            <svg class="w-3.5 h-3.5 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Service 2: AI Productivity -->
+        <div
+          class="glass-panel glass-panel-hover p-8 rounded-lg flex flex-col justify-between group transition-all duration-300">
+          <div>
+            <div
+              class="w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center text-cyan-400 border border-blue-500/20 mb-6 group-hover:scale-110 transition-transform duration-300">
+              <!-- AI/Chip SVG -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-3" data-i18n="service2_title">AI Productivity</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6 font-light" data-i18n="service2_desc">
+              Build proprietary knowledge graphs and custom workflows. We implement local LLM agents and customized
+              automations to recapture up to 15 hours per workweek.
+            </p>
+          </div>
+          <button
+            class="btn-open-booking text-xs font-semibold text-cyan-400 hover:text-white flex items-center group-hover:translate-x-1 transition-all"
+            data-service="AI Productivity" data-i18n="service2_cta">
+            Initiate Implementation
+            <svg class="w-3.5 h-3.5 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Service 3: Career Growth -->
+        <div
+          class="glass-panel glass-panel-hover p-8 rounded-lg flex flex-col justify-between group transition-all duration-300">
+          <div>
+            <div
+              class="w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center text-cyan-400 border border-blue-500/20 mb-6 group-hover:scale-110 transition-transform duration-300">
+              <!-- Growth/Ascent SVG -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-3" data-i18n="service3_title">Career Growth</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6 font-light" data-i18n="service3_desc">
+              Strategic career plotting. We map modern industry demands against your competencies, establishing
+              actionable promotion pathways and negotiating peak compensation packages.
+            </p>
+          </div>
+          <button
+            class="btn-open-booking text-xs font-semibold text-cyan-400 hover:text-white flex items-center group-hover:translate-x-1 transition-all"
+            data-service="Career Growth" data-i18n="service3_cta">
+            Map My Pathway
+            <svg class="w-3.5 h-3.5 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Service 4: Executive Branding -->
+        <div
+          class="glass-panel glass-panel-hover p-8 rounded-lg flex flex-col justify-between group transition-all duration-300">
+          <div>
+            <div
+              class="w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center text-cyan-400 border border-blue-500/20 mb-6 group-hover:scale-110 transition-transform duration-300">
+              <!-- Shield/Crown SVG -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-3" data-i18n="service4_title">Executive Branding</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6 font-light" data-i18n="service4_desc">
+              Positioning founders and corporate officers as visionary thought leaders. Custom ghostwriting, keynotes
+              architecture, and high-impact media placements.
+            </p>
+          </div>
+          <button
+            class="btn-open-booking text-xs font-semibold text-cyan-400 hover:text-white flex items-center group-hover:translate-x-1 transition-all"
+            data-service="Executive Branding" data-i18n="service4_cta">
+            Deploy Brand Audit
+            <svg class="w-3.5 h-3.5 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Service 5: Compliance & Risk Advisory -->
+        <div
+          class="glass-panel glass-panel-hover p-8 rounded-lg flex flex-col justify-between group transition-all duration-300">
+          <div>
+            <div
+              class="w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center text-cyan-400 border border-blue-500/20 mb-6 group-hover:scale-110 transition-transform duration-300">
+              <!-- Security Key SVG -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-3" data-i18n="service5_title">Compliance & Risk Advisory</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6 font-light" data-i18n="service5_desc">
+              Aligning tech implementation with cross-border policies. Protect your enterprise intellectual property and
+              align operations with global SOC2, GDPR, and AI compliance standards.
+            </p>
+          </div>
+          <button
+            class="btn-open-booking text-xs font-semibold text-cyan-400 hover:text-white flex items-center group-hover:translate-x-1 transition-all"
+            data-service="Compliance & Risk Advisory" data-i18n="service5_cta">
+            Review Compliance Status
+            <svg class="w-3.5 h-3.5 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Service 6: Leadership Development -->
+        <div
+          class="glass-panel glass-panel-hover p-8 rounded-lg flex flex-col justify-between group transition-all duration-300">
+          <div>
+            <div
+              class="w-12 h-12 rounded-lg bg-blue-600/10 flex items-center justify-center text-cyan-400 border border-blue-500/20 mb-6 group-hover:scale-110 transition-transform duration-300">
+              <!-- Hexagonal Compass SVG -->
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                  d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z" />
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white mb-3" data-i18n="service6_title">Leadership Development</h3>
+            <p class="text-sm text-slate-400 leading-relaxed mb-6 font-light" data-i18n="service6_desc">
+              Transform managers into high-performance directors. We deliver micro-leadership frameworks covering
+              radical candor, algorithmic management, and remote team building.
+            </p>
+          </div>
+          <button
+            class="btn-open-booking text-xs font-semibold text-cyan-400 hover:text-white flex items-center group-hover:translate-x-1 transition-all"
+            data-service="Leadership Development" data-i18n="service6_cta">
+            Initiate Alignment Session
+            <svg class="w-3.5 h-3.5 ml-1.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ABOUT & PHILOSOPHY (HUMAN + TECH)
+       ========================================== -->
+  <section id="philosophy" class="py-24 relative z-20 border-t border-white/5 bg-[#020205]/60">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+
+        <!-- Left: Branding copy -->
+        <div class="lg:col-span-5 space-y-6">
+          <h2 class="text-xs font-semibold uppercase tracking-widest text-cyan-400" data-i18n="about_tag">Our Core
+            Doctrine</h2>
+          <h3 class="text-3xl md:text-4xl font-extrabold text-white leading-tight" data-i18n="about_title">
+            Hybrid Intelligence:<br>
+            Where Wisdom Meets Speed
+          </h3>
+          <p class="text-slate-400 font-light leading-relaxed" data-i18n="about_desc1">
+            Traditional consulting is broken—bloated cohorts charging excessive fees for slow slide decks. We believe
+            the future belongs to the lean, hybrid operator.
+          </p>
+          <p class="text-slate-400 font-light leading-relaxed" data-i18n="about_desc2">
+            Nexora integrates **deep human executive guidance** with **automated technical frameworks** to deliver
+            strategic execution in hours, not weeks.
+          </p>
+
+          <div class="pt-4 flex items-center gap-4">
+            <span class="text-xs font-mono text-cyan-400 bg-cyan-950/20 py-1 px-3.5 rounded border border-cyan-400/20"
+              data-i18n="about_badge1">AI-Augmented Workflows</span>
+            <span class="text-xs font-mono text-blue-400 bg-blue-950/20 py-1 px-3.5 rounded border border-blue-400/20"
+              data-i18n="about_badge2">Human-Guided Advisory</span>
+          </div>
+        </div>
+
+        <!-- Right: Interactive Dashboard comparing models -->
+        <div class="lg:col-span-7">
+          <div class="glass-panel p-6 md:p-8 rounded-2xl border border-white/10 relative overflow-hidden">
+
+            <!-- Glow background overlay -->
+            <div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-full blur-2xl pointer-events-none">
+            </div>
+
+            <!-- Tab Toggles -->
+            <div class="flex items-center justify-between border-b border-white/5 pb-6 mb-6">
+              <span class="text-xs uppercase font-mono tracking-widest text-slate-500"
+                data-i18n="compare_title">Comparative Matrix</span>
+              <div class="inline-flex rounded-lg p-1 bg-slate-950/80 border border-white/5">
+                <button id="btn-paradigm-traditional"
+                  class="px-4 py-2 text-xs font-semibold rounded-md transition-all duration-300 text-slate-400 hover:text-white"
+                  data-i18n="compare_tab_trad">
+                  Traditional
+                </button>
+                <button id="btn-paradigm-nexora"
+                  class="px-4 py-2 text-xs font-semibold rounded-md transition-all duration-300 bg-blue-600 text-white shadow-lg shadow-blue-500/20"
+                  data-i18n="compare_tab_nexora">
+                  Nexora Paradigm
+                </button>
+              </div>
+            </div>
+
+            <!-- Dashboard Content Panels -->
+            <div class="relative min-h-[300px]">
+
+              <!-- Panel 1: Traditional Model -->
+              <div id="panel-traditional"
+                class="paradigm-panel space-y-6 hidden opacity-0 scale-95 pointer-events-none absolute w-full">
+                <p class="text-sm text-slate-400 italic" data-i18n="trad_desc">Slow turnaround times, fragmented tools,
+                  and high labor costs lead to diminished outcomes.</p>
+
+                <div class="space-y-4">
+                  <!-- Metric 1 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-semibold text-slate-500 uppercase mb-2">
+                      <span data-i18n="trad_metric1">Delivery Speed</span>
+                      <span data-i18n="trad_metric1_val">3 to 5 Weeks</span>
+                    </div>
+                    <div class="h-2 w-full bg-slate-900 rounded-full overflow-hidden">
+                      <div class="h-full bg-red-500/40 rounded-full" style="width: 25%"></div>
+                    </div>
+                  </div>
+                  <!-- Metric 2 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-semibold text-slate-500 uppercase mb-2">
+                      <span data-i18n="trad_metric2">Operational Costs</span>
+                      <span data-i18n="trad_metric2_val">$10,000+ Base Fee</span>
+                    </div>
+                    <div class="h-2 w-full bg-slate-900 rounded-full overflow-hidden">
+                      <div class="h-full bg-red-500/40 rounded-full" style="width: 90%"></div>
+                    </div>
+                  </div>
+                  <!-- Metric 3 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-semibold text-slate-500 uppercase mb-2">
+                      <span data-i18n="trad_metric3">Strategy Personalization</span>
+                      <span data-i18n="trad_metric3_val">Standard Templates</span>
+                    </div>
+                    <div class="h-2 w-full bg-slate-900 rounded-full overflow-hidden">
+                      <div class="h-full bg-red-500/40 rounded-full" style="width: 35%"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-red-950/10 border border-red-500/15 rounded p-4 text-xs text-red-400"
+                  data-i18n="trad_warning">
+                  ⚠️ Siloed operations, heavy manual revisions, and dependency on static industry datasets.
+                </div>
+              </div>
+
+              <!-- Panel 2: Nexora Model (Active initially) -->
+              <div id="panel-nexora" class="paradigm-panel space-y-6 relative opacity-100 scale-100">
+                <p class="text-sm text-cyan-400/90 italic font-light" data-i18n="nexora_desc">Leveraging proprietary AI
+                  tooling alongside direct mentorship for lightning-fast implementation.</p>
+
+                <div class="space-y-4">
+                  <!-- Metric 1 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-semibold text-slate-400 uppercase mb-2">
+                      <span data-i18n="nexora_metric1">Delivery Speed</span>
+                      <span class="text-cyan-400 font-mono font-bold" data-i18n="nexora_metric1_val">24 to 48
+                        Hours</span>
+                    </div>
+                    <div class="h-2 w-full bg-slate-900 rounded-full overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full" style="width: 95%">
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Metric 2 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-semibold text-slate-400 uppercase mb-2">
+                      <span data-i18n="nexora_metric2">Operational Efficiency</span>
+                      <span class="text-cyan-400 font-mono font-bold" data-i18n="nexora_metric2_val">10x Output
+                        Boost</span>
+                    </div>
+                    <div class="h-2 w-full bg-slate-900 rounded-full overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full" style="width: 90%">
+                      </div>
+                    </div>
+                  </div>
+                  <!-- Metric 3 -->
+                  <div>
+                    <div class="flex justify-between text-xs font-semibold text-slate-400 uppercase mb-2">
+                      <span data-i18n="nexora_metric3">Strategy Personalization</span>
+                      <span class="text-cyan-400 font-mono font-bold" data-i18n="nexora_metric3_val">Deep Neural Context
+                        Integration</span>
+                    </div>
+                    <div class="h-2 w-full bg-slate-900 rounded-full overflow-hidden">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-cyan-400 rounded-full" style="width: 85%">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  class="bg-cyan-950/10 border border-cyan-500/20 rounded p-4 text-xs text-cyan-400 flex items-start gap-2">
+                  <svg class="w-4.5 h-4.5 text-cyan-400 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                      d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                  <span data-i18n="nexora_info">Dynamic knowledge base integration, real-time metrics tracking, and
+                    tailored executive positioning templates.</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT SECTION
+       ========================================== -->
+  <section id="contact" class="py-24 relative z-20 border-t border-white/5 bg-[#030712]/30">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16">
+
+        <!-- Left: Details & Information -->
+        <div class="lg:col-span-5 space-y-8">
+          <div>
+            <h2 class="text-xs font-semibold uppercase tracking-widest text-cyan-400 mb-3" data-i18n="contact_tag">Get
+              in Touch</h2>
+            <p class="text-3xl md:text-4xl font-extrabold text-white" data-i18n="contact_title">Let's Build the Future
+            </p>
+            <p class="mt-4 text-slate-400 font-light leading-relaxed" data-i18n="contact_subtitle">
+              Have specific regulatory questions, or ready to overhaul your personal brand portfolio? Drop us a line.
+            </p>
+          </div>
+
+          <div class="space-y-6 pt-4">
+
+            <!-- Email -->
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded border border-white/5 bg-slate-900/50 flex items-center justify-center text-cyan-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold" data-i18n="contact_email_lbl">
+                  Direct Communication</p>
+                <a href="mailto:partner@nexora.co"
+                  class="text-white hover:text-cyan-400 transition-colors text-sm font-medium">partner@nexora.co</a>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded border border-white/5 bg-slate-900/50 flex items-center justify-center text-cyan-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold" data-i18n="contact_phone_lbl">
+                  Secure Line</p>
+                <a href="tel:+18005550199"
+                  class="text-white hover:text-cyan-400 transition-colors text-sm font-medium">+1 (800) 555-0199</a>
+              </div>
+            </div>
+
+            <!-- Address -->
+            <div class="flex items-center gap-4">
+              <div
+                class="w-10 h-10 rounded border border-white/5 bg-slate-900/50 flex items-center justify-center text-cyan-400">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs text-slate-500 uppercase tracking-wider font-semibold" data-i18n="contact_hubs_lbl">
+                  Operational Hubs</p>
+                <p class="text-white text-sm font-medium">Silicon Valley • New York • London</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Right: Modern minimal contact form -->
+        <div class="lg:col-span-7">
+          <div class="glass-panel p-8 rounded-2xl border border-white/5">
+
+            <!-- Success Notification Alert -->
+            <div id="contact-success-msg"
+              class="hidden mb-6 bg-cyan-950/20 border border-cyan-400/30 text-cyan-400 text-sm px-4 py-3 rounded flex items-center gap-2 transition-all duration-300">
+              <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span data-i18n="contact_success_text">Message transmitted successfully. An associate will connect with
+                you via secure channel shortly.</span>
+            </div>
+
+            <form id="contact-form" class="space-y-6">
+
+              <!-- Row Name & Email -->
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-2">
+                  <label for="contact-name" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider"
+                    data-i18n="contact_form_name_lbl">Full Name</label>
+                  <input type="text" id="contact-name"
+                    class="w-full bg-slate-950/65 border border-white/10 rounded px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-light"
+                    data-i18n="contact_form_name_plh" placeholder="e.g. Marcus Aurelius" required>
+                </div>
+                <div class="space-y-2">
+                  <label for="contact-email" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider"
+                    data-i18n="contact_form_email_lbl">Email Address</label>
+                  <input type="email" id="contact-email"
+                    class="w-full bg-slate-950/65 border border-white/10 rounded px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-light"
+                    data-i18n="contact_form_email_plh" placeholder="name@company.com" required>
+                </div>
+              </div>
+
+              <!-- Message Textarea -->
+              <div class="space-y-2">
+                <label for="contact-message" class="block text-xs font-semibold text-slate-400 uppercase tracking-wider"
+                  data-i18n="contact_form_msg_lbl">Message Description</label>
+                <textarea id="contact-message" rows="5"
+                  class="w-full bg-slate-950/65 border border-white/10 rounded px-4 py-3 text-white text-sm focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400 transition-all font-light resize-none"
+                  data-i18n="contact_form_msg_plh"
+                  placeholder="Provide a brief summary of your enterprise requirements..." required></textarea>
+              </div>
+
+              <!-- Action button -->
+              <button type="submit" id="contact-submit-btn"
+                class="w-full py-4 bg-white hover:bg-slate-200 text-black text-sm font-semibold rounded shadow-xl transition-all duration-300 flex items-center justify-center"
+                data-i18n="contact_form_btn">
+                Send Secure Message
+              </button>
+
+            </form>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="py-12 relative z-20 border-t border-white/5 bg-[#020205]/90">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center pb-8 border-b border-white/5">
+
+        <!-- Logo block -->
+        <div class="md:col-span-4 space-y-3">
+          <a href="#" class="text-xl font-bold tracking-[0.2em] text-white">
+            NEX<span class="text-cyan-400">O</span>RA
+          </a>
+          <p class="text-xs text-slate-500 font-light" data-i18n="footer_desc">
+            Empowering smarter careers with hybrid human-AI advisory.
+          </p>
+        </div>
+
+        <!-- Links blocks -->
+        <div class="md:col-span-8 flex flex-wrap gap-x-12 gap-y-4 md:justify-end text-xs font-medium text-slate-400">
+          <a href="#services" class="hover:text-cyan-400 transition-colors" data-i18n="footer_dir_services">Services
+            Directory</a>
+          <a href="#philosophy" class="hover:text-cyan-400 transition-colors"
+            data-i18n="footer_dir_philosophy">Strategic Philosophy</a>
+          <a href="#contact" class="hover:text-cyan-400 transition-colors" data-i18n="footer_dir_contact">Contact
+            Hub</a>
+          <button class="btn-open-booking hover:text-cyan-400 transition-colors focus:outline-none"
+            data-i18n="footer_dir_wizard">Scheduler Wizard</button>
+        </div>
+
+      </div>
+
+      <!-- Bottom Credits and Licensing -->
+      <div
+        class="flex flex-col md:flex-row items-center justify-between pt-8 text-[11px] text-slate-500 font-light space-y-4 md:space-y-0">
+        <div data-i18n="footer_legal">
+          © 2026 Nexora Group Inc. All dimensions of intelligence protected.
+        </div>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-cyan-400" data-i18n="footer_privacy">Privacy Policy</a>
+          <a href="#" class="hover:text-cyan-400" data-i18n="footer_terms">Terms of Advisory</a>
+          <a href="#" class="hover:text-cyan-400" data-i18n="footer_risk">Risk Disclosures</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       MULTIPLE STEP SCHEDULER WIZARD MODAL
+       ========================================== -->
+  <div id="consultation-modal"
+    class="fixed inset-0 w-full h-full hidden items-center justify-center z-50 bg-black/85 backdrop-blur-md transition-all duration-300 px-4">
+
+    <!-- Modal panel wrap -->
+    <div
+      class="modal-content-panel w-full max-w-2xl bg-[#030712]/95 border border-white/10 rounded-2xl overflow-hidden shadow-2xl scale-95 opacity-0 transition-all duration-300">
+
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-white/5 bg-slate-950/50">
+        <h3 class="text-sm font-bold uppercase tracking-wider text-white" data-i18n="modal_title">Consultation Strategy
+          Wizard</h3>
+        <button id="modal-close-btn"
+          class="text-slate-400 hover:text-white p-1 hover:bg-white/5 rounded transition-all focus:outline-none"
+          aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Step Progress Line -->
+      <div class="relative px-8 pt-6 pb-2">
+        <div class="h-0.5 w-full bg-slate-800 absolute left-0 top-[28px] z-0"></div>
+        <div id="wizard-progress-line"
+          class="h-0.5 bg-gradient-to-r from-blue-500 to-cyan-400 absolute left-0 top-[28px] z-0 transition-all duration-300"
+          style="width: 0%"></div>
+
+        <div class="relative z-10 flex justify-between">
+          <!-- Node 1 -->
+          <div class="progress-node flex flex-col items-center">
+            <div
+              class="node-ring w-4 h-4 rounded-full border border-cyan-400 bg-slate-900 transition-all flex items-center justify-center">
+            </div>
+            <span class="node-text text-[10px] uppercase font-mono tracking-widest mt-2 text-cyan-400">Focus</span>
+          </div>
+          <!-- Node 2 -->
+          <div class="progress-node flex flex-col items-center">
+            <div
+              class="node-ring w-4 h-4 rounded-full border border-slate-700 bg-slate-900 transition-all flex items-center justify-center">
+            </div>
+            <span class="node-text text-[10px] uppercase font-mono tracking-widest mt-2 text-slate-500">Timeline</span>
+          </div>
+          <!-- Node 3 -->
+          <div class="progress-node flex flex-col items-center">
+            <div
+              class="node-ring w-4 h-4 rounded-full border border-slate-700 bg-slate-900 transition-all flex items-center justify-center">
+            </div>
+            <span class="node-text text-[10px] uppercase font-mono tracking-widest mt-2 text-slate-500">Details</span>
+          </div>
+          <!-- Node 4 -->
+          <div class="progress-node flex flex-col items-center">
+            <div
+              class="node-ring w-4 h-4 rounded-full border border-slate-700 bg-slate-900 transition-all flex items-center justify-center">
+            </div>
+            <span class="node-text text-[10px] uppercase font-mono tracking-widest mt-2 text-slate-500">Confirm</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modal Main Body / Step Container -->
+      <div class="p-8">
+
+        <!-- ==================== STEP 1: Focus Area Selection ==================== -->
+        <div class="wizard-step" data-step="1">
+          <h4 class="text-base font-bold text-white mb-2" data-i18n="step1_title">Identify Focus Advisory Field</h4>
+          <p class="text-xs text-slate-400 mb-6 font-light" data-i18n="step1_desc">Select the core service domain
+            requiring strategic alignment.</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <button
+              class="wizard-service-card text-left p-4 rounded-lg border border-slate-800 bg-slate-900/40 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+              data-service-name="LinkedIn Optimization">
+              <span class="block text-xs font-bold text-white mb-1" data-i18n="service1_title">LinkedIn
+                Optimization</span>
+              <span class="block text-[10px] text-slate-400 font-light">Profile copy writing & inbound target
+                audit.</span>
+            </button>
+            <button
+              class="wizard-service-card text-left p-4 rounded-lg border border-slate-800 bg-slate-900/40 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+              data-service-name="AI Productivity">
+              <span class="block text-xs font-bold text-white mb-1" data-i18n="service2_title">AI Productivity</span>
+              <span class="block text-[10px] text-slate-400 font-light">Custom local LLM agents & workflow
+                graphs.</span>
+            </button>
+            <button
+              class="wizard-service-card text-left p-4 rounded-lg border border-slate-800 bg-slate-900/40 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+              data-service-name="Career Growth">
+              <span class="block text-xs font-bold text-white mb-1" data-i18n="service3_title">Career Growth</span>
+              <span class="block text-[10px] text-slate-400 font-light">Pathway mapping & salary negotiations.</span>
+            </button>
+            <button
+              class="wizard-service-card text-left p-4 rounded-lg border border-slate-800 bg-slate-900/40 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+              data-service-name="Executive Branding">
+              <span class="block text-xs font-bold text-white mb-1" data-i18n="service4_title">Executive Branding</span>
+              <span class="block text-[10px] text-slate-400 font-light">Ghostwriting, placement, & media
+                profiles.</span>
+            </button>
+            <button
+              class="wizard-service-card text-left p-4 rounded-lg border border-slate-800 bg-slate-900/40 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+              data-service-name="Compliance & Risk Advisory">
+              <span class="block text-xs font-bold text-white mb-1" data-i18n="service5_title">Compliance & Risk</span>
+              <span class="block text-[10px] text-slate-400 font-light">Risk analysis & policy configurations.</span>
+            </button>
+            <button
+              class="wizard-service-card text-left p-4 rounded-lg border border-slate-800 bg-slate-900/40 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+              data-service-name="Leadership Development">
+              <span class="block text-xs font-bold text-white mb-1" data-i18n="service6_title">Leadership
+                Development</span>
+              <span class="block text-[10px] text-slate-400 font-light">Micro-leadership & team coordination.</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- ==================== STEP 2: Time Selection ==================== -->
+        <div class="wizard-step hidden" data-step="2">
+          <h4 class="text-base font-bold text-white mb-2" data-i18n="step2_title">Configure Advisory Timeline</h4>
+          <p class="text-xs text-slate-400 mb-6 font-light" data-i18n="step2_desc">Select a suitable window on the
+            virtual board calendar.</p>
+
+          <div class="space-y-4">
+            <div class="grid grid-cols-3 gap-2">
+
+              <!-- Slot 1 -->
+              <button
+                class="calendar-slot text-center p-3 rounded-lg border border-slate-800 bg-slate-900/20 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+                data-date="Mon, June 15" data-time="10:00 AM EST">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold mb-1">Mon Jun
+                  15</span>
+                <span class="block text-xs font-bold text-white">10:00 AM</span>
+                <span class="block text-[9px] text-cyan-400 mt-1 font-mono" data-i18n="slot_status">Available</span>
+              </button>
+
+              <!-- Slot 2 -->
+              <button
+                class="calendar-slot text-center p-3 rounded-lg border border-slate-800 bg-slate-900/20 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+                data-date="Mon, June 15" data-time="2:30 PM EST">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold mb-1">Mon Jun
+                  15</span>
+                <span class="block text-xs font-bold text-white">2:30 PM</span>
+                <span class="block text-[9px] text-cyan-400 mt-1 font-mono" data-i18n="slot_status">Available</span>
+              </button>
+
+              <!-- Slot 3 -->
+              <button
+                class="calendar-slot text-center p-3 rounded-lg border border-slate-800 bg-slate-900/20 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+                data-date="Tue, June 16" data-time="9:00 AM EST">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold mb-1">Tue Jun
+                  16</span>
+                <span class="block text-xs font-bold text-white">9:00 AM</span>
+                <span class="block text-[9px] text-cyan-400 mt-1 font-mono" data-i18n="slot_status">Available</span>
+              </button>
+
+              <!-- Slot 4 -->
+              <button
+                class="calendar-slot text-center p-3 rounded-lg border border-slate-800 bg-slate-900/20 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+                data-date="Tue, June 16" data-time="4:00 PM EST">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold mb-1">Tue Jun
+                  16</span>
+                <span class="block text-xs font-bold text-white">4:00 PM</span>
+                <span class="block text-[9px] text-cyan-400 mt-1 font-mono" data-i18n="slot_status">Available</span>
+              </button>
+
+              <!-- Slot 5 -->
+              <button
+                class="calendar-slot text-center p-3 rounded-lg border border-slate-800 bg-slate-900/20 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+                data-date="Wed, June 17" data-time="11:30 AM EST">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold mb-1">Wed Jun
+                  17</span>
+                <span class="block text-xs font-bold text-white">11:30 AM</span>
+                <span class="block text-[9px] text-cyan-400 mt-1 font-mono" data-i18n="slot_status">Available</span>
+              </button>
+
+              <!-- Slot 6 -->
+              <button
+                class="calendar-slot text-center p-3 rounded-lg border border-slate-800 bg-slate-900/20 hover:border-cyan-400/50 hover:bg-slate-950/60 transition-all"
+                data-date="Wed, June 17" data-time="3:00 PM EST">
+                <span class="block text-[10px] uppercase tracking-wider text-slate-500 font-semibold mb-1">Wed Jun
+                  17</span>
+                <span class="block text-xs font-bold text-white">3:00 PM</span>
+                <span class="block text-[9px] text-cyan-400 mt-1 font-mono" data-i18n="slot_status">Available</span>
+              </button>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== STEP 3: Client Details ==================== -->
+        <div class="wizard-step hidden" data-step="3">
+          <h4 class="text-base font-bold text-white mb-2" data-i18n="step3_title">Corporate Demographics</h4>
+          <p class="text-xs text-slate-400 mb-6 font-light" data-i18n="step3_desc">Provide relevant background context
+            to maximize briefing efficacy.</p>
+
+          <form id="wizard-details-form" class="space-y-4" onsubmit="return false;">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="space-y-1">
+                <label for="wizard-name" class="block text-[10px] font-semibold text-slate-400 uppercase tracking-wider"
+                  data-i18n="wizard_name_lbl">Full Name</label>
+                <input type="text" id="wizard-name"
+                  class="w-full bg-slate-950 border border-white/10 rounded px-4 py-2.5 text-white text-xs focus:outline-none focus:border-cyan-400"
+                  data-i18n="contact_form_name_plh" placeholder="Aelius Hadrinus" required>
+              </div>
+              <div class="space-y-1">
+                <label for="wizard-email"
+                  class="block text-[10px] font-semibold text-slate-400 uppercase tracking-wider"
+                  data-i18n="wizard_email_lbl">Email Address</label>
+                <input type="email" id="wizard-email"
+                  class="w-full bg-slate-950 border border-white/10 rounded px-4 py-2.5 text-white text-xs focus:outline-none focus:border-cyan-400"
+                  data-i18n="contact_form_email_plh" placeholder="aelius@hadrinus.com" required>
+              </div>
+            </div>
+
+            <div class="space-y-1">
+              <label for="wizard-role" class="block text-[10px] font-semibold text-slate-400 uppercase tracking-wider"
+                data-i18n="wizard_role_lbl">Current Organization Role</label>
+              <input type="text" id="wizard-role"
+                class="w-full bg-slate-950 border border-white/10 rounded px-4 py-2.5 text-white text-xs focus:outline-none focus:border-cyan-400"
+                placeholder="VP of Product / Executive Officer" required>
+            </div>
+          </form>
+        </div>
+
+        <!-- ==================== STEP 4: Success Screen ==================== -->
+        <div class="wizard-step hidden text-center space-y-6" data-step="4">
+          <div
+            class="w-16 h-16 rounded-full bg-cyan-400/10 border border-cyan-400 flex items-center justify-center text-cyan-400 mx-auto animate-bounce">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+
+          <div>
+            <h4 class="text-lg font-bold text-white mb-2" data-i18n="step4_title">Strategy Briefing Reserved</h4>
+            <p class="text-xs text-slate-400 max-w-sm mx-auto font-light" data-i18n="step4_desc">An algorithm
+              verification invite and custom brief draft has been issued to your email.</p>
+          </div>
+
+          <div id="wizard-success-details"
+            class="bg-slate-950/80 border border-white/5 rounded-xl p-5 text-left max-w-md mx-auto">
+            <!-- Populated dynamically via script -->
+          </div>
+
+          <div class="pt-2">
+            <button onclick="document.getElementById('modal-close-btn').click();"
+              class="px-6 py-2.5 text-xs font-semibold uppercase tracking-wider text-black bg-cyan-400 hover:bg-cyan-300 rounded transition-all"
+              data-i18n="wizard_success_btn">
+              Initialize Dashboard
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer (Navigation Controls) -->
+      <div class="flex items-center justify-between px-8 py-4 border-t border-white/5 bg-slate-950/50">
+        <button id="wizard-btn-prev"
+          class="text-xs font-semibold text-slate-400 hover:text-white px-4 py-2 flex items-center focus:outline-none">
+          <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+          </svg>
+          <span data-i18n="wizard_btn_prev">Back</span>
+        </button>
+
+        <button id="wizard-btn-next"
+          class="px-5 py-2.5 text-xs font-semibold rounded bg-white hover:bg-slate-200 text-black flex items-center focus:outline-none transition-all">
+          <span data-i18n="wizard_btn_next">Continue</span>
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </button>
+
+        <button id="wizard-btn-submit"
+          class="hidden px-5 py-2.5 text-xs font-semibold rounded bg-cyan-400 text-black hover:bg-cyan-300 flex items-center focus:outline-none transition-all">
+          <span data-i18n="wizard_btn_submit">Finalize Booking</span>
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
